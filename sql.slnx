@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="sql/sql.vcxproj" Id="3f7fecdb-9941-4bd9-83f6-1a08340527d3" />
+</Solution>
